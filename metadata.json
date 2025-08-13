@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "name": "OKE ALT DEMO Ver1.0 0813_MINT/Voice/Pay/Vert",
+  "description": "ALT Ver1.0|Ver 2.7 - Email-first flow with multi-format minting.",
+  "prompt": ""
+}
